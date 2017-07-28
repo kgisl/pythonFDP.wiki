@@ -5,13 +5,12 @@ Welcome to the pythonFDP wiki!
 # Header 0 
 # Header 1 
 ## Header 2 
+
+Javascript is also very easy. But it needs more experience.
+
 ### Header 3 
 
-```python
-
-# Single Line Python Comment shows up on the ToC
-print("Hello World") 
-x = y + 5
+Python is a wonderful programming language. 
 
 ```
 
