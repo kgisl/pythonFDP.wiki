@@ -30,8 +30,6 @@ Javascript is also very easy. But it needs more experience.
 
 Python is a wonderful programming language. 
 
-```
-
 ## Header 44 
 
 
